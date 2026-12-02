@@ -1,5 +1,7 @@
 # php-gitops-lab
 
+**Read online:** [adam-bouafia.github.io/php-gitops-lab](https://adam-bouafia.github.io/php-gitops-lab/)
+
 A GitOps delivery pipeline for a small PHP-FPM + nginx app: GitLab CI builds
 and pushes images, Flux pulls them into a Kubernetes cluster and reconciles
 the Git state, and kube-prometheus-stack watches the result. Built to learn
